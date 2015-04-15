@@ -25,6 +25,7 @@
 
 ### Stage5 : 배터리를 달아보자.
 * Micro USB socket 5V, 2A 대신 배터리를 달아보자.
+ps://www.youtube.com/watch?v=6Wj7bu3MkI8
 
 ### Stage6 : 목표를 재산정 하자.
 * 지금까지의 경험과 한계점들을 토대로 드론이나 RC 카 중 선택하자.
