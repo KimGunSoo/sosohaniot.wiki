@@ -30,6 +30,10 @@
 ### Stage6 : 목표를 재산정 하자.
 * 지금까지의 경험과 한계점들을 토대로 드론이나 RC 카 중 선택하자.
 * 혹은 완전 다른 아이디어를 모색하자.
+* [film yourself](https://www.youtube.com/watch?v=tc7AZWaHm4o)
+* [RC car + camera](https://www.youtube.com/watch?v=E-lXtJrgLvQ)
+* [AA 건전지](https://www.youtube.com/watch?v=iErFlwIdk0I)
+* https://www.youtube.com/watch?v=a9dF4WGi0zg
 
 ### Stage7 : 스마트폰으로 조정할 수 있게 해보자.
 * 기능에 맞는 안드로이드 App을 만들자.
