@@ -40,3 +40,4 @@
 * 기능에 맞는 안드로이드 App을 만들자.
 
 ### advanced : 카메라를 달아보자.
+* [카메라 설정](http://www.icbanq.com/pbloger/board_View.aspx?number=303)
