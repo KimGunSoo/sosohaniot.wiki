@@ -22,6 +22,7 @@
 
 ### Stage4 : 무선으로 연결해보자.
 * wifi device(?)를 장착하여 무선환경을 구축하자.
+* usb wifi dongle 예시 (http://robomecha.co.kr/product/detail.html?product_no=274&cate_no=93&display_group=1&cafe_mkt=naver_ks&mkt_in=Y&ghost_mall_id=naver&ref=naver_open&NaPm=ct%3Di8ji10ds%7Cci%3D269853761570f4121056669d2c821669faae6bf1%7Ctr%3Dslsl%7Csn%3D220611%7Chk%3Dff3f88054a24dd71973a7719f9215f5ce143b18d)
 
 ### Stage5 : 배터리를 달아보자.
 * Micro USB socket 5V, 2A 대신 배터리를 달아보자.
